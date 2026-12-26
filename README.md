@@ -1,5 +1,7 @@
 ![Roy木易 · @roymuyi](night.png)
 
-[![抖音直播防暂停 · 切换标签页或暂时离开时，让直播继续播放。手动暂停仍然有效。](live.png)](https://github.com/roymuyi/douyin-live-keepalive)
+### 嗨，我是 Roy 👋
 
-[![AIDD Learning · AI 药物研发学习记录](learning.png)](https://github.com/roymuyi/AIDD-learning)
+我姓杨，把「杨」拆开就成了「木易」。叫我 Roy 或者木易都行。
+
+最近想用 AI 拍点小短片。比如，给你十秒钟拍「雨停了，路灯亮了」，你会先拍天上的云，还是水洼里的倒影？
